@@ -1,0 +1,39 @@
+# Xcode user-specific data
+xcuserdata/
+*.xcuserdatad/
+*.xcuserstate
+
+# Xcode derived data and build output
+DerivedData/
+build/
+*.ipa
+*.dSYM.zip
+*.dSYM
+
+# Xcode workspace generated files
+*.xcworkspace/xcuserdata/
+
+# Swift Package Manager
+.build/
+*.resolved
+
+# CocoaPods (not used, but defensive)
+Pods/
+Podfile.lock
+
+# Carthage (not used, but defensive)
+Carthage/Build/
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+*.swp
+
+# Snapshot test reference images (regenerated on device — do not track unless pinned)
+# Uncomment the line below to exclude them if you prefer not to commit reference images
+# **/__Snapshots__/
+
+# Environment / secrets (none used, but defensive)
+.env
+*.pem

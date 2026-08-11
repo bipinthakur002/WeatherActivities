@@ -1,0 +1,191 @@
+{
+  "sourceLanguage" : "en",
+  "strings" : {
+    "nav_title_search" : {
+      "localizations" : {
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Activity Forecast" } }
+      }
+    },
+    "search_placeholder" : {
+      "localizations" : {
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Search for a city…" } }
+      }
+    },
+    "search_idle_title" : {
+      "localizations" : {
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Find Your Next Adventure" } }
+      }
+    },
+    "search_idle_subtitle" : {
+      "localizations" : {
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Search for a city to see which activities are best suited for the next 7 days." } }
+      }
+    },
+    "search_searching" : {
+      "localizations" : {
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Searching cities…" } }
+      }
+    },
+    "search_no_results" : {
+      "localizations" : {
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "No cities found" } }
+      }
+    },
+    "search_no_results_subtitle" : {
+      "localizations" : {
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Try a different city name or check your spelling." } }
+      }
+    },
+    "action_retry" : {
+      "localizations" : {
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Try Again" } }
+      }
+    },
+    "action_clear_search" : {
+      "localizations" : {
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Clear search" } }
+      }
+    },
+    "loading_forecast" : {
+      "localizations" : {
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Loading forecast…" } }
+      }
+    },
+    "label_best_days" : {
+      "localizations" : {
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Best days:" } }
+      }
+    },
+    "label_activity_ranking_subtitle" : {
+      "localizations" : {
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "7-day activity forecast" } }
+      }
+    },
+    "activity_skiing" : {
+      "localizations" : {
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Skiing" } }
+      }
+    },
+    "activity_surfing" : {
+      "localizations" : {
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Surfing" } }
+      }
+    },
+    "activity_outdoor_sightseeing" : {
+      "localizations" : {
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Outdoor Sightseeing" } }
+      }
+    },
+    "activity_indoor_sightseeing" : {
+      "localizations" : {
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Indoor Sightseeing" } }
+      }
+    },
+    "rationale_skiing_excellent" : {
+      "localizations" : {
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Excellent conditions — fresh snow and cold temperatures" } }
+      }
+    },
+    "rationale_skiing_fair" : {
+      "localizations" : {
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Decent conditions with some snow expected" } }
+      }
+    },
+    "rationale_skiing_poor" : {
+      "localizations" : {
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Poor ski conditions — too warm or insufficient snow" } }
+      }
+    },
+    "rationale_surfing_excellent" : {
+      "localizations" : {
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Great swell and wind conditions for surfing" } }
+      }
+    },
+    "rationale_surfing_fair" : {
+      "localizations" : {
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Moderate conditions — manageable waves expected" } }
+      }
+    },
+    "rationale_surfing_poor" : {
+      "localizations" : {
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Unfavourable wind and precipitation for surfing" } }
+      }
+    },
+    "rationale_outdoor_excellent" : {
+      "localizations" : {
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Beautiful weather — perfect for exploring outdoors" } }
+      }
+    },
+    "rationale_outdoor_fair" : {
+      "localizations" : {
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Mixed weather but mostly dry and comfortable" } }
+      }
+    },
+    "rationale_outdoor_poor" : {
+      "localizations" : {
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Rain or extreme temperatures expected" } }
+      }
+    },
+    "rationale_indoor_excellent" : {
+      "localizations" : {
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Wet or cold outside — great time for museums and galleries" } }
+      }
+    },
+    "rationale_indoor_fair" : {
+      "localizations" : {
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Good balance of indoor and outdoor options" } }
+      }
+    },
+    "rationale_indoor_poor" : {
+      "localizations" : {
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Fantastic outdoor weather — but indoor sites are still open!" } }
+      }
+    },
+    "rationale_no_data" : {
+      "localizations" : {
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "No forecast data available" } }
+      }
+    },
+    "error_network_unavailable" : {
+      "localizations" : {
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "No internet connection" } }
+      }
+    },
+    "error_city_not_found" : {
+      "localizations" : {
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "City not found" } }
+      }
+    },
+    "error_forecast_unavailable" : {
+      "localizations" : {
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Forecast unavailable" } }
+      }
+    },
+    "error_invalid_response" : {
+      "localizations" : {
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Unexpected server response" } }
+      }
+    },
+    "error_generic_title" : {
+      "localizations" : {
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Something went wrong" } }
+      }
+    },
+    "error_recovery_network" : {
+      "localizations" : {
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Check your connection and try again." } }
+      }
+    },
+    "error_recovery_city" : {
+      "localizations" : {
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Try searching for a different city." } }
+      }
+    },
+    "error_recovery_generic" : {
+      "localizations" : {
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Please try again." } }
+      }
+    }
+  },
+  "version" : "1.0"
+}
